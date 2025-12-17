@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sesli AI Asistanım</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f7f6;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            color: #333;
+        }
+        .container {
+            text-align: center;
+            padding: 2rem;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            max-width: 500px;
+        }
+        h1 { color: #1a1a1a; }
+        p { line-height: 1.6; color: #666; }
+        .status-badge {
+            display: inline-block;
+            padding: 5px 15px;
+            background: #e1f5fe;
+            color: #039be5;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Sesli Asistan Test Sayfası</h1>
+        <p>ElevenLabs altyapısı ile çalışan yapay zeka asistanına hoş geldiniz.</p>
+        <div class="status-badge">Sistem Aktif</div>
+        <p><small>Konuşmaya başlamak için sağ alttaki ikona tıklayın.</small></p>
+    </div>
+
+    <elevenlabs-convai agent-id="agent_8501kcpy2qpkfwftt1xbbhrc75j0"></elevenlabs-convai>
+    <script src="https://unpkg.com/@elevenlabs/convai-widget-embed" async type="text/javascript"></script>
+    </body>
+</html>
